@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <meta name="keywords" content="AgeFun — Опрос" />
+    <meta name="description" content="AgeFun — Опрос" />
+
+    <title>AgeFun — Опрос</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+<body>
+    <header>
+        <div class="container head">
+            <a href="index.html" class="logo">AgeFun</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">О нас</a></li>
+                    <li><a href="catalog.html">Умный каталог</a></li>
+                    <li><a href="register.html">Регистрация</a></li>
+                    <li><a href="profile.html">Личный кабинет</a></li>
+                    <li><a href="admin.html">Админ-панель</a></li>
+                    <li><a href="o.html" class="active">Опрос</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="quiz-section">
+        <div class="container">
+            <h1 class="quiz-title">🎉 Праздничный опрос 🎊</h1>
+            <p class="quiz-subtitle">Проверь свои знания о праздниках!</p>
+
+            <div class="quiz-container">
+                <!-- Вопрос 1 -->
+                <div class="quiz-card">
+                    <h3>Вопрос 1: Какой праздник отмечают 1 января?</h3>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="wrong">
+                            <span>Рождество</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="correct">
+                            <span>Новый год</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="wrong">
+                            <span>День защитника Отечества</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 2 -->
+                <div class="quiz-card">
+                    <h3>Вопрос 2: Что традиционно дарят на день рождения?</h3>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="correct">
+                            <span>Подарки и торт</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="wrong">
+                            <span>Ёлку</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="wrong">
+                            <span>Пасхальные яйца</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 3 -->
+                <div class="quiz-card">
+                    <h3>Вопрос 3: Какой праздник считается семейным?</h3>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="wrong">
+                            <span>Хэллоуин</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="correct">
+                            <span>Пасха</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="wrong">
+                            <span>День святого Валентина</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 4 -->
+                <div class="quiz-card">
+                    <h3>Вопрос 4: Что обычно проводят компании на корпоратив?</h3>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="wrong">
+                            <span>Пикник в лесу</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="correct">
+                            <span>Праздничный вечер с играми</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="wrong">
+                            <span>Соревнования по футболу</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 5 -->
+                <div class="quiz-card">
+                    <h3>Вопрос 5: Какой праздник ассоциируется с ёлкой и подарками?</h3>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="wrong">
+                            <span>8 Марта</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="wrong">
+                            <span>День Победы</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="correct">
+                            <span>Новый год</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button id="submitQuiz" class="quiz-submit-btn">Проверить ответы</button>
+                <div id="quizResult" class="quiz-result"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="index.html" class="footer-logo">AgeFun</a>
+                <div class="footer-icons">
+                    <div class="footer-icon">
+                        <a href="">Ясмина Гарипова</a>
+                        <img src="img/vk.jpg" alt="VK">
+                    </div>
+                    <div class="footer-icon">
+                        <a href="">898724334234</a>
+                        <img src="img/number..jpg" alt="Телефон">
+                    </div>
+                    <div class="footer-icon">
+                        <a href="">garipova270508</a>
+                        <img src="img/MAX.jpg" alt="MAX">
+                    </div>
+                </div>
+                <div class="footer-line"></div>
+                <div class="footer-bottom">
+                    <p>Играй с удовольствием</p>
+                    <p>© 2026 AgeFun. Все права защищены</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="test.js"></script>
+ 
+</body>
+
+</html>
